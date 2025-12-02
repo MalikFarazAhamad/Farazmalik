@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Faraz Malik</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #071a2c;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #0a1e33;
+            flex-wrap: wrap;
+        }
+
+        header .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #4aa8ff;
+        }
+
+        header nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: #bcd3e6;
+            font-weight: 500;
+        }
+
+        header .talk-btn {
+            padding: 10px 25px;
+            background: #4aa8ff;
+            border: none;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        /* SERVICES SECTION */
+        .services {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .services h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+            color: #4aa8ff;
+        }
+
+        .services p {
+            color: #bcd3e6;
+            margin-bottom: 40px;
+            font-size: 17px;
+        }
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 30px;
+        }
+
+        .service-box {
+            background: #0a1e33;
+            padding: 25px;
+            border-radius: 15px;
+            border: 1px solid #123456;
+            transition: 0.3s;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hover Glow Effect */
+        .service-box:hover {
+            transform: translateY(-8px);
+            border-color: #4aa8ff;
+            box-shadow: 0 0 18px #4aa8ff;
+        }
+
+        .service-box h3 {
+            color: #4aa8ff;
+            margin-bottom: 10px;
+            font-size: 22px;
+        }
+
+        .service-box p {
+            color: #bcd3e6;
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0a1e33;
+            padding: 40px 8%;
+            margin-top: 60px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-box {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-box h3 {
+            color: #4aa8ff;
+            margin-bottom: 15px;
+        }
+
+        .footer-box a,
+        .footer-box p {
+            color: #bcd3e6;
+            font-size: 15px;
+            text-decoration: none;
+            line-height: 1.6;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #123456;
+            font-size: 14px;
+            color: #bcd3e6;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header { text-align: center; }
+            header nav { justify-content: center; }
+            .services h1 { font-size: 32px; }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Faraz Malik</div>
+
+       
+          <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+           <a href="notes.html">notes</a>
+            <!-- <a href="#" style="color:#4aa8ff;">Services</a>
+            <a href="#">Contact</a>  -->
+            <!-- <a href="#">Projects</a> -->
+        </nav>
+
+        <a href="https://wa.me/923060951690" target="_blank">
+            <button class="talk-btn">LET'S TALK</button>
+        </a>
+    </header>
+
+    <!-- SERVICES SECTION -->
+    <section class="services">
+        <h1>My Services</h1>
+        <p>I provide professional and modern digital services with quality, creativity, and passion.</p>
+
+        <div class="service-container">
+
+            <div class="service-box">
+                <h3>Web Design</h3>
+                <p>Modern UI/UX based website designs with responsive layouts, beautiful color themes, and high-quality user experience.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Full-Stack Development</h3>
+                <p>Complete website applications using Python, Django, HTML, CSS, and databases. Fast, secure, and scalable.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Python Development</h3>
+                <p>Automation scripts, data handling systems, API integration, and advanced backend systems in Python.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>SEO Optimization</h3>
+                <p>Boost your ranking, optimize keywords, improve website speed, and generate organic traffic.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Content Writing</h3>
+                <p>High-quality articles, blog posts, and website content focused on clarity, accuracy, and SEO.</p>
+            </div>
+
+            <div class="service-box">
+                <h3>Branding & Graphics</h3>
+                <p>Logos, banners, business identity designs with clean modern graphics and creative visuals.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h3>About Me</h3>
+                <p>I'm Aznain Hameed — SEO Expert, Content Writer, and Web Designer dedicated to helping brands grow online.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>Email: farazmalik1690@gmail.com</p>
+                <p>Phone: +92 306 0085141</p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/faraz-malik-19a21a262/" target="_blank">Faraz Malik</a></p>
+                <p><a href="https://www.youtube.com/@mr.farazmalik">Youtube channel</a></p>
+                <p><a href="https://whatsapp.com/channel/0029VahDpCC0AgWJwvEU9D1G">whatsapp Channel</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Faraz Malik. All rights reserved. 
+        </div>
+    </footer>
+
+</body>
+</html>

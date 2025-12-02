@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About|| Faraz Malik</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+
+        body {
+            background: #071a2c;
+            color: white;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            background: #0a1e33;
+            flex-wrap: wrap;
+        }
+
+        header .logo {
+            font-size: 28px;
+            font-weight: 700;
+            color: #4aa8ff;
+        }
+
+        header nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header nav a {
+            text-decoration: none;
+            color: #bcd3e6;
+            font-weight: 500;
+        }
+
+        header .talk-btn {
+            padding: 10px 25px;
+            background: #4aa8ff;
+            border: none;
+            color: white;
+            border-radius: 25px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            padding: 70px 8%;
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-img {
+            flex: 1;
+            text-align: center;
+        }
+
+        .about-img img {
+            width: 380px;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .about-text h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .about-text h1 span {
+            color: #4aa8ff;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: #bcd3e6;
+            line-height: 1.7;
+        }
+
+        .about-boxes {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 25px;
+        }
+
+        .box {
+            background: #0a1e33;
+            padding: 20px;
+            border-radius: 12px;
+            width: 170px;
+            text-align: center;
+            border: 1px solid #123456;
+        }
+
+        .box h3 {
+            color: #4aa8ff;
+            font-size: 22px;
+        }
+
+        .box p {
+            font-size: 15px;
+            color: #bcd3e6;
+        }
+        .box {
+    background: #0a1e33;
+    padding: 20px;
+    border-radius: 12px;
+    width: 170px;
+    text-align: center;
+    border: 1px solid #123456;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+/* BEAUTIFUL GLOW HOVER EFFECT */
+.box:hover {
+    transform: translateY(-10px) scale(1.07);
+    box-shadow: 0 0 20px #4aa8ff, 0 0 40px #4aa8ff;
+    border-color: #4aa8ff;
+    background: #0d2744;
+}
+
+.box h3, .box p {
+    transition: 0.4s ease;
+}
+
+/* Text glow on hover */
+.box:hover h3,
+.box:hover p {
+    color: #ffffff;
+    text-shadow: 0 0 10px #4aa8ff;
+}
+
+
+        /* FOOTER */
+        footer {
+            background: #0a1e33;
+            padding: 40px 8%;
+            margin-top: 40px;
+        }
+
+        .footer-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer-box {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .footer-box h3 {
+            color: #4aa8ff;
+            margin-bottom: 15px;
+        }
+
+        .footer-box p,
+        .footer-box a {
+            color: #bcd3e6;
+            font-size: 15px;
+            line-height: 1.6;
+            text-decoration: none;
+        }
+
+        .footer-box a:hover {
+            color: #4aa8ff;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #123456;
+            color: #bcd3e6;
+            font-size: 14px;
+        }
+
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-text h1 {
+                font-size: 35px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            header {
+                text-align: center;
+                gap: 15px;
+            }
+
+            .about {
+                padding: 40px 5%;
+            }
+
+            .about-text h1 {
+                font-size: 30px;
+            }
+
+            .box {
+                width: 100%;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">Faraz Malik</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html" style="color:#4aa8ff;">About Me</a>
+           <a href="notes.html">notes</a>
+            <!-- <a href="#" style="color:#4aa8ff;">Services</a>
+            <a href="#">Contact</a>  -->
+            <!-- <a href="#">Projects</a> -->
+        </nav>
+
+        <a href="https://wa.me/923060951690" target="_blank">
+            <button class="talk-btn">LET'S TALK</button>
+        </a>
+    </header>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        
+        <div class="about-img">
+            <img src="about.png" alt="Faraz Malik">
+        </div>
+
+        <div class="about-text">
+            <h1>About <span>Me</span></h1>
+
+            <p>
+                I'm <strong>Faraz Malik</strong> — a passionate <strong>Web Designer</strong> and 
+                <strong>Python Developer</strong> with strong experience in creating modern, responsive, 
+                and user-friendly websites.  
+            </p>
+
+            <p>
+                I specialize in both frontend and backend development using HTML, CSS, JavaScript, 
+                and Python Django. My goal is to build digital experiences that look clean, perform fast, 
+                and solve real-world problems.
+            </p>
+
+            <p>
+                I love working on creative projects, learning new technologies, and improving my skills 
+                every single day to deliver high-quality work to my clients.
+            </p>
+
+            <div class="about-boxes">
+                <div class="box">
+                    <h3>50+</h3>
+                    <p>Projects Done</p>
+                </div>
+
+                <div class="box">
+                    <h3>3+</h3>
+                    <p>Years Experience</p>
+                </div>
+
+                <div class="box">
+                    <h3>30+</h3>
+                    <p>Happy Clients</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-container">
+
+            <div class="footer-box">
+                <h3>About Me</h3>
+                <p>I'm Faraz Malik — Web Designer, Python Developer & Tech Enthusiast.</p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Contact</h3>
+                <p>Email: farazmalik1690@gmail.com</p>
+                <p>Phone: +92 306 0085141</p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/faraz-malik-19a21a262/" target="_blank">Faraz Malik</a></p>
+                <p><a href="https://www.youtube.com/@mr.farazmalik">YouTube channel</a></p>
+                <p><a href="https://whatsapp.com/channel/0029VahDpCC0AgWJwvEU9D1G">WhatsApp Channel</a></p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2025 Faraz Malik. All rights reserved.
+        </div>
+    </footer>
+
+</bod
